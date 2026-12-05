@@ -1,0 +1,6 @@
+{
+  "name": "Ventas a Crédito",
+  "description": "Control de cartera, ventas a crédito, abonos y recibos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
